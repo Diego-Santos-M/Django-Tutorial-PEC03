@@ -1,0 +1,15 @@
+{% extends "base_generic.html" %}
+
+{% block content %}
+  <h1>Lista de autores</h1>
+
+  {% if author_list %}
+    <ul>
+      {% for author in author_list %}
+        <li>{{ author.last_name }}, {{ author.first_name }}</li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No hay autores en la biblioteca.</p>
+  {% endif %}
+{% endblock %}
